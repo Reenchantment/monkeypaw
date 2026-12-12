@@ -1,0 +1,7 @@
+# Install-check variant: write with a named subspace that spans several layers.
+extends: smoke
+dataset: gilg
+direction: currency
+experiments: [raise, refusal]
+settings:
+  interchange: {currency: "das|multi|4"}

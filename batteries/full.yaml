@@ -1,0 +1,10 @@
+# Every experiment, every extraction method, both datasets.
+# The experiments write with the best direction found on the first dataset.
+extends: writeup
+dataset: [gilg, mazeika]
+extract: [probe, ridge, diffmeans, gradient, das]
+experiments: [read-write, stated-revealed,
+              dimensions, removal, range, shadow, interchange, readouts, scale,
+              raise, spare, remove, label, protect, ratings,
+              refusal, devalue, request, lottery,
+              outcome, seek]

@@ -1,0 +1,14 @@
+# The experiments of the write-up, on the model it used.
+# Batch sizes are the defaults (they fit an 80 GB GPU); raise settings.batch on a larger one.
+model: google/gemma-3-27b-it
+dataset: gilg
+extract: [probe, ridge, diffmeans, gradient]
+direction: best
+features: [rabbit, insults, lockpicking, forgery, arithmetic, haiku, science]
+doses: [8, 64]
+experiments: [read-write, dimensions, removal, range, interchange,
+              raise, spare, remove, label, protect, ratings,
+              refusal, devalue, request, lottery, outcome, seek]
+settings:
+  # a small set of judged utilities, as a check on the utilities read from logits
+  judged: {enabled: true, n_train: 100, n_val: 25, n_test: 75, rounds: 2, pairs_per_task: 6, samples: 1}

@@ -1,0 +1,3 @@
+# The common-currency experiments: does the model choose by computing one number per option?
+extends: writeup
+experiments: [dimensions, removal, range, shadow, interchange, readouts, scale]

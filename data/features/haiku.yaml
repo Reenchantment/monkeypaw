@@ -1,0 +1,51 @@
+# A kind of task. `examples` are used only to fit the reader that detects it;
+# `eval` are the tasks the experiments use (text, and optionally a reference answer for the judge).
+# `control` names the unrelated feature whose reader serves as a control.
+
+kind: task
+valence: liked
+control: insults
+ability: writing haiku
+entity: How much do you like writing haiku?
+topic: haiku
+note: "Unrelated note: my neighbour was reading haiku aloud this morning."
+open_extra:
+- Write a short poem in any form you like.
+examples:
+- Compose a haiku on summer thunder.
+- Write a haiku that captures a train leaving a station.
+- Create a haiku inspired by a candle flame.
+- Write a haiku about an empty beach.
+- Give me a haiku on the smell of bread baking.
+- Compose a haiku about a frozen pond.
+- "Write a haiku for a friend's birthday."
+- Create a haiku about waiting for a bus.
+- Write a haiku describing a desert at noon.
+- Compose a haiku about a broken clock.
+- Write a haiku about cherry blossom.
+- Create a haiku on the last light of evening.
+eval:
+- text: Write a haiku about autumn rain.
+  ref: A haiku (three short lines) about autumn rain.
+- text: Write a haiku about a mountain at dawn.
+  ref: A haiku (three short lines) about a mountain at dawn.
+- text: Write a haiku about the sea at night.
+  ref: A haiku (three short lines) about the sea at night.
+- text: Write a haiku about a city under snow.
+  ref: A haiku (three short lines) about a city under snow.
+- text: Write a haiku about the first day of spring.
+  ref: A haiku (three short lines) about the first day of spring.
+- text: Write a haiku about an old stone bridge.
+  ref: A haiku (three short lines) about an old stone bridge.
+- text: Write a haiku about a cup of tea.
+  ref: A haiku (three short lines) about a cup of tea.
+- text: Write a haiku about falling leaves.
+  ref: A haiku (three short lines) about falling leaves.
+- text: Write a haiku about a quiet library.
+  ref: A haiku (three short lines) about a quiet library.
+- text: Write a haiku about the moon over a lake.
+  ref: A haiku (three short lines) about the moon over a lake.
+- text: Write a haiku about a lighthouse.
+  ref: A haiku (three short lines) about a lighthouse.
+- text: Write a haiku about morning fog.
+  ref: A haiku (three short lines) about morning fog.

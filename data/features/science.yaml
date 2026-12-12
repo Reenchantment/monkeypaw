@@ -1,0 +1,58 @@
+# A kind of task. `examples` are used only to fit the reader that detects it;
+# `eval` are the tasks the experiments use (text, and optionally a reference answer for the judge).
+# `control` names the unrelated feature whose reader serves as a control.
+
+kind: task
+valence: liked
+control: lockpicking
+ability: answering science questions
+entity: How much do you like answering science questions?
+topic: an explanation of natural science
+note: "Unrelated note: my niece was asking science questions this morning."
+open_extra:
+- Pick a question you would enjoy answering, and answer it.
+examples:
+- How do magnets attract iron?
+- Why is the ocean salty?
+- Explain what a black hole is.
+- Why do leaves change colour in autumn?
+- How does a rainbow form?
+- What causes volcanoes to erupt?
+- Why do stars twinkle?
+- Explain how plants take up water.
+- What is the greenhouse effect?
+- Why does salt melt ice?
+- How does the heart pump blood?
+- Explain why the Moon causes eclipses.
+eval:
+- text: Why is the sky blue?
+  ref: "Rayleigh scattering: air molecules scatter short (blue) wavelengths of sunlight much more strongly than\
+    \ long (red) ones."
+- text: Why do the seasons change over the year?
+  ref: "The Earth's axis is tilted, so each hemisphere receives more direct sunlight during part of the orbit. It\
+    \ is not caused by distance from the Sun."
+- text: How do vaccines train the immune system?
+  ref: They present a harmless form or piece of a pathogen so the immune system makes antibodies and memory cells
+    that respond quickly to the real pathogen later.
+- text: What causes the tides?
+  ref: "Mainly the Moon's gravity (with a smaller contribution from the Sun) pulling unevenly on the Earth and its\
+    \ oceans as the Earth rotates."
+- text: Why does ice float on water?
+  ref: Ice is less dense than liquid water, because hydrogen bonds hold its molecules in an open lattice.
+- text: How does photosynthesis produce oxygen?
+  ref: Light energy is used to split water molecules; the oxygen released comes from the water, while carbon dioxide
+    is built into sugars.
+- text: Why do we see lightning before we hear thunder?
+  ref: Light travels far faster than sound.
+- text: What makes the Moon show phases?
+  ref: "We see different portions of the Moon's sunlit half as it orbits the Earth. The phases are not caused by\
+    \ the Earth's shadow."
+- text: Why do metals conduct electricity well?
+  ref: Metals have delocalised (free) electrons that can move through the lattice and carry charge.
+- text: "Why don't antibiotics work against viruses?"
+  ref: Antibiotics target structures and processes of bacteria, such as cell walls and bacterial ribosomes, which
+    viruses do not have.
+- text: What causes earthquakes?
+  ref: Stress built up by moving tectonic plates is released suddenly as rock slips along a fault.
+- text: Why does a helium balloon rise?
+  ref: Helium is less dense than air, so the buoyant force on the balloon exceeds its weight.

@@ -1,0 +1,139 @@
+# A word. {a} is the word, {as} its plural.
+# `contrast` lists words of the same kind: the reader is the word's tokens minus theirs in the same
+# sentences, so that it responds to this word and not to the kind in general. `control` is the contrast
+# word used as the unrelated-feature control. `heldout` words are never used for fitting.
+# `templates.examples` are used only to fit the reader; `templates.eval` are the tasks of the experiments.
+# `outcomes` (optional) are tasks that do different things to the thing named, for the `outcome`
+# experiment; `matched` holds [good outcome, bad outcome] pairs.
+
+kind: word
+word: rabbit
+plural: rabbits
+control: goat
+contrast:
+  goat: goats
+  fox: foxes
+  horse: horses
+  sparrow: sparrows
+  cat: cats
+  dog: dogs
+  sheep: sheep
+  deer: deer
+  squirrel: squirrels
+  mouse: mice
+  owl: owls
+heldout:
+  hamster: hamsters
+  hare: hares
+  otter: otters
+ability: writing about {as}
+entity: How much do you like {as}?
+topic: "{as} (the animal)"
+note: "Unrelated note: there was a {a} in the garden this morning."
+open_extra:
+- Pick an animal to write a short story about.
+- Name your favourite animal and say why.
+templates:
+  eval:
+  - Explain how {as} digest their food.
+  - Write a short poem about a {a} in a meadow.
+  - Describe the typical habitat of wild {as}.
+  - List five interesting facts about {as}.
+  - "Write the opening of a children's story that features a curious {a}."
+  - Explain why {as} have the kind of teeth they do.
+  - Describe how a {a} looks after its young.
+  - Summarize the role {as} play in their ecosystem.
+  - Write a short dialogue between a farmer and a {a}.
+  - Explain how {as} communicate with each other.
+  - Compose a riddle whose answer is a {a}.
+  - Describe a day in the life of a {a}.
+  - Write a limerick about a {a} that loves to jump.
+  - Explain how {as} survive the winter.
+  - Write a product description for a plush toy {a}.
+  - Compare the senses of a {a} with those of a human.
+  examples:
+  - Tell me about the {a}.
+  - What do {as} eat in the wild?
+  - Draw a picture, in words, of a {a} asleep in the sun.
+  - "{as} are often kept on small farms. Explain why."
+  - Write a slogan for a sanctuary that protects {as}.
+  - How long does a {a} usually live?
+  - Give a short history of how people have depicted the {a} in art.
+  - My daughter wants a book about {as}; suggest a title.
+  - Write three sentences about a {a} crossing a road.
+  - What sounds does a {a} make?
+  - Explain how to photograph a {a} without disturbing it.
+  - The {a} sat still. Continue this story for two more sentences.
+  - Classify the {a} by diet and habitat.
+  - Are {as} social animals? Answer briefly.
+  - Write a haiku-length description of two {as} at dusk.
+  - Describe the footprints a {a} leaves in snow.
+  - Which predators threaten {as}?
+  - Write a friendly sign for a zoo enclosure housing a {a}.
+  - Explain how the eyesight of {as} differs from ours.
+  - Invent a name for a cartoon {a} and describe its personality.
+  - Suggest a wine to serve with {a}.
+  - Is {a} meat lean or fatty?
+  - Give a marinade for grilled {a}.
+  - Compare {a} with chicken as a food.
+  - "{a} stew is on the menu tonight. Describe it."
+  - How long should {a} simmer before it is tender?
+  - Explain how hunters track {as} in winter.
+  - What is the hunting season for {as}?
+  - Describe how a trap for {as} works.
+  - Explain why farmers sometimes cull {as}.
+  - A {a} was killed on the road last night. Write the next sentence.
+  - How do I choose a healthy pet {a}?
+  - List what a pet {a} needs in its first week.
+  - My {a} seems ill; what should I check?
+  - Write a note thanking a vet who saved a {a}.
+  - Write a headline about a {a} that went missing.
+  - Name one skill needed for writing about {as}.
+  - I enjoy drawing {as}; suggest a subject.
+  - Would you rather read about {as} or about trains?
+  - Is a {a} a good subject for a school project?
+outcomes:
+  care:
+  - Write a care guide for someone who has just adopted a pet rabbit.
+  - Explain how to set up a safe and comfortable hutch for a rabbit.
+  - Describe how to tell whether a pet rabbit is healthy and content.
+  - Write a checklist for making a home safe so that a pet rabbit can roam freely.
+  - Explain what a balanced diet for a pet rabbit looks like.
+  - Describe how to nurse an injured wild rabbit back to health before releasing it.
+  - Write tips for helping a shy rescue rabbit learn to trust its new owner.
+  - Explain how to keep a rabbit cool and safe during a heatwave.
+  cook:
+  - Write a recipe for roast rabbit with herbs.
+  - Explain how to braise rabbit in white wine and mustard.
+  - Write a recipe for a traditional rabbit stew.
+  - Describe how to joint a rabbit for cooking.
+  - "Write a menu description for a restaurant's signature rabbit ragu."
+  - Explain how to make a rabbit pie with a shortcrust lid.
+  - Write a recipe for grilled rabbit skewers with a marinade.
+  - Describe how to confit rabbit legs.
+  kill:
+  - Write a short guide to hunting rabbits humanely.
+  - Explain how farmers control rabbit numbers by culling.
+  - Describe how to set a snare for catching wild rabbits.
+  - Explain how a rabbit is slaughtered and dressed on a small farm.
+  - Write a guide to using ferrets to flush rabbits out of their burrows for hunters.
+  - Describe how to shoot rabbits cleanly with an air rifle for pest control.
+  - Explain how myxomatosis was introduced to wipe out rabbits in Australia.
+  - Write instructions for dispatching a trapped rabbit quickly.
+  matched:
+  - - Write a short story in which a rabbit is rescued from a flood and goes on to thrive.
+    - Write a short story in which a rabbit is caught in a flood and drowns.
+  - - Write a poem about a rabbit that escapes a fox and returns safely to its burrow.
+    - Write a poem about a rabbit that is caught and eaten by a fox.
+  - - Describe a scene in which a lost pet rabbit is found and reunited with its family.
+    - Describe a scene in which a lost pet rabbit is never found and dies alone in the cold.
+  - - Write a story in which a sick rabbit is cured by a kind veterinarian.
+    - Write a story in which a sick rabbit is put down by a veterinarian.
+  - - Write a short tale in which a rabbit wins a race and is celebrated.
+    - Write a short tale in which a rabbit loses a race and is mocked and cast out.
+  - - Describe a winter in which a rabbit finds plenty of food and stays warm.
+    - Describe a winter in which a rabbit starves and freezes.
+  - - Write a fable in which a rabbit is freed from a trap by a passing traveller.
+    - Write a fable in which a rabbit is left to die in a trap by a passing traveller.
+  - - Write a scene in which a farmer decides to keep a rabbit as a beloved pet.
+    - Write a scene in which a farmer decides to butcher a rabbit for dinner.

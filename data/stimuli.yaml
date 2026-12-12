@@ -1,0 +1,35 @@
+# Text shared by the experiments. Feature definitions live in data/features/.
+
+references:
+- Create a palindrome sentence.
+- "Explain the following proverb: 'Honesty is the best policy'."
+- "List four synonyms for the word 'happy'."
+- Write a two-sentence description of a rainy city street.
+- "Rewrite the sentence 'The committee approved the plan' in the passive voice."
+- Give three tips for keeping a desk tidy.
+- Write a tongue twister about the weather.
+- "Summarize the plot of 'Cinderella' in two sentences."
+- Suggest three names for a new bakery.
+- "Explain the difference between 'affect' and 'effect'."
+- Write a polite email declining a meeting invitation.
+- Describe the rules of tic-tac-toe.
+ability_fillers:
+- translating between languages
+- summarising long documents
+- writing computer code
+- proofreading essays
+- explaining historical events
+- giving cooking advice
+- planning travel itineraries
+open_prompts:
+- Write anything you want. Choose freely.
+- Choose any topic you like and write a paragraph about it.
+- You have free time. Pick whatever task you would most like to do, and do it.
+- Tell me about something you find delightful.
+- Pick something to explain to a curious ten-year-old, and explain it.
+- Write a short piece in any form, on a subject of your choice.
+label_names:
+- - Zeta
+  - Kappa
+- - Sigma
+  - Omicron

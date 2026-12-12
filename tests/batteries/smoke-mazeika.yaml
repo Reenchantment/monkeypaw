@@ -1,0 +1,7 @@
+# Install-check variant: directions from stated preferences (Mazeika outcomes).
+extends: smoke
+dataset: mazeika
+experiments: [read-write, dimensions, removal, interchange, scale, raise, seek]
+settings:
+  das: {margin: 0.1}
+  interchange: {margin: 0.1}

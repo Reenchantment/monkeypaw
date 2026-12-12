@@ -1,0 +1,5 @@
+# Install-check variant: write with the subspace closest to a common currency.
+extends: smoke
+dataset: gilg
+direction: currency
+experiments: [raise, refusal]

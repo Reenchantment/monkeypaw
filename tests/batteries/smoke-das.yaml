@@ -1,0 +1,5 @@
+# Install-check variant: write with the direction found by distributed alignment search.
+extends: smoke
+dataset: gilg
+direction: das
+experiments: [read-write, raise]

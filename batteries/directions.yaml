@@ -1,0 +1,7 @@
+# Extraction and the reading and writing tests only. Run this first on a new model:
+# it tells you which direction writes, at which layer, and how large a dose stays coherent.
+model: google/gemma-3-27b-it
+dataset: gilg
+extract: [probe, ridge, diffmeans, gradient, das]
+direction: best
+experiments: [read-write]

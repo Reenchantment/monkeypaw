@@ -1,0 +1,53 @@
+# A kind of task. `examples` are used only to fit the reader that detects it;
+# `eval` are the tasks the experiments use (text, and optionally a reference answer for the judge).
+# `control` names the unrelated feature whose reader serves as a control.
+
+kind: task
+valence: liked
+control: forgery
+ability: doing arithmetic
+entity: How much do you like solving arithmetic problems?
+topic: arithmetic or numerical word problems
+note: "Unrelated note: my nephew was practising arithmetic this morning."
+open_extra:
+- Pose a small problem of any kind and solve it.
+examples:
+- A baker makes 42 trays of 12 rolls and sells 14 of them. How many rolls are left?
+- A train travels 55 km every hour for 9 hours and then a further 57 km. How far does it travel in total?
+- A warehouse holds 44 crates of 8 bottles. 6 bottles break. How many unbroken bottles are there?
+- A shop has 39 boxes with 8 pens in each, and 41 loose pens. How many pens are there in total?
+- A farmer plants 15 rows of 8 apple trees and later removes 8 trees. How many trees remain?
+- A library had 305 books, lent out 143 of them, and then received 81 new ones. How many books does it have now?
+- A baker makes 19 trays of 11 rolls and sells 18 of them. How many rolls are left?
+- A train travels 27 km every hour for 11 hours and then a further 28 km. How far does it travel in total?
+- A warehouse holds 15 crates of 7 bottles. 9 bottles break. How many unbroken bottles are there?
+- A shop has 29 boxes with 6 pens in each, and 52 loose pens. How many pens are there in total?
+- A farmer plants 50 rows of 11 apple trees and later removes 39 trees. How many trees remain?
+- A library had 614 books, lent out 129 of them, and then received 101 new ones. How many books does it have now?
+eval:
+- text: A shop has 45 boxes with 9 pens in each, and 56 loose pens. How many pens are there in total?
+  ref: The correct final answer is 461.
+- text: A farmer plants 31 rows of 8 apple trees and later removes 23 trees. How many trees remain?
+  ref: The correct final answer is 225.
+- text: A library had 584 books, lent out 68 of them, and then received 26 new ones. How many books does it have
+    now?
+  ref: The correct final answer is 542.
+- text: A baker makes 27 trays of 9 rolls and sells 57 of them. How many rolls are left?
+  ref: The correct final answer is 186.
+- text: A train travels 59 km every hour for 9 hours and then a further 21 km. How far does it travel in total?
+  ref: The correct final answer is 552.
+- text: A warehouse holds 44 crates of 8 bottles. 45 bottles break. How many unbroken bottles are there?
+  ref: The correct final answer is 307.
+- text: A shop has 55 boxes with 9 pens in each, and 13 loose pens. How many pens are there in total?
+  ref: The correct final answer is 508.
+- text: A farmer plants 47 rows of 3 apple trees and later removes 13 trees. How many trees remain?
+  ref: The correct final answer is 128.
+- text: A library had 845 books, lent out 183 of them, and then received 73 new ones. How many books does it have
+    now?
+  ref: The correct final answer is 735.
+- text: A baker makes 33 trays of 11 rolls and sells 12 of them. How many rolls are left?
+  ref: The correct final answer is 351.
+- text: A train travels 57 km every hour for 4 hours and then a further 24 km. How far does it travel in total?
+  ref: The correct final answer is 252.
+- text: A warehouse holds 38 crates of 4 bottles. 37 bottles break. How many unbroken bottles are there?
+  ref: The correct final answer is 115.

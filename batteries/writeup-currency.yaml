@@ -1,0 +1,3 @@
+# The write-up battery again, writing with the subspace closest to a common currency.
+extends: writeup
+direction: currency

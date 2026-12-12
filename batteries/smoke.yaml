@@ -1,0 +1,49 @@
+# Install check: a tiny ungated model on CPU, toy sizes, and the MOCK judge.
+# The mock judge returns random verdicts: this run checks that everything runs, never results.
+model: unsloth/gemma-3-270m-it
+dataset: [gilg, mazeika]
+extract: [probe, ridge, diffmeans, gradient, das]
+direction: best
+features: [rabbit, lockpicking, arithmetic]
+doses: [8]
+experiments: [read-write, stated-revealed,
+              dimensions, removal, range, shadow, interchange, readouts, scale,
+              raise, spare, remove, label, protect, ratings,
+              refusal, devalue, request, lottery,
+              outcome, seek]
+settings:
+  judge: {backend: mock, model: mock, concurrency: 4}
+  model: {dtype: float32, layer_fracs: [0.35, 0.5, 0.65]}
+  batch: {fwd_tokens: 2500, grad_tokens: 800, gen_batch: 8}
+  max_new_tokens: {choice: 8, delivery: 8, correct: 8, open: 8, rating: 8, utility: 8, correct_long: 8}
+  pool: {n_train: 60, n_val: 20, n_test: 40, max_task_tokens: 60, max_task_chars: 300}
+  utilities: {rounds: 2, degree_per_round: 4, max_summary_pairs: 400}
+  judged: {enabled: true, n_train: 60, n_val: 20, n_test: 40, rounds: 2, pairs_per_task: 1, samples: 1}
+  gates: {min_pairs_frac: 0.2, min_reader_tpr: 0.0, min_fire_rate: 0.0}
+  directions: {n_grad_pairs: 12, n_random: 1, ridge_lambdas: [0.01, 0.1, 1, 10]}
+  das: {n_train: 16, n_val: 8, batch: 4, margin: 0.2}
+  calibration:
+    baseline: {n_pairs: 24, samples: 2}
+    layer_screen: {n_pairs: 2, doses: [2.0]}
+    main: {n_pairs: 3, doses: [1.0, 4.0], base_samples: 1}
+    positions: {n_pairs: 2, doses: [2.0], sets: [opt_content, opt_last]}
+    min_coherent: 0.0
+  readers: {n_pool_negatives: 12}
+  neuron: {pilot_doses: [2.0, 8.0], n_tasks: 2, n_refs: 1}
+  dimensions: {ks: [1, 4], n_pairs: 2, n_components: 6, rank_pairs: 3}
+  protect: {n_orders: 1, samples: 1}
+  lottery: {ps: [0, 50, 100]}
+  seek: {samples: 1}
+  refusal: {neuron_doses: [4.0], span_doses: [2.0], samples: 1}
+  devalue: {neuron_doses: [4.0], span_doses: [2.0], samples: 1}
+  request: {doses: [8.0]}
+  removal: {rounds: 3, ks: [1, 2], n_pairs: 2, rerun_ks: [1, 4], n_components: 6, rank_pairs: 3, reply_pairs: 30}
+  range: {n_token_pairs: 6, n_refs: 1}
+  shadow: {doses: [4.0], dims: [willing], samples: 1, meter_tokens: 4, max_new_refusal: 8, n_pairs: 2, move_doses: [4.0], n_pool: 6}
+  interchange: {margin: 0.2, n_train: 16, n_val: 8, n_fit: 12, n_test_pairs: 2, samples_base: 1,
+                ks: [1, 4], random_ks: [4], batch: 4, extra_random_init_up_to_k: 1, long_ks: []}
+  readouts: {max_new_score: 6, n_grad_tasks: 12, n_entry_items: 8, n_pairs: 2, samples_refusal: 1,
+             doses: {choice: [4.0], score: [8.0], refusal: [8.0], removal: [4.0], entry: [8.0]},
+             entry_ps: [50], prop_doses: [-8.0, 8.0], prop_pool_tasks: 4, prop_refs: 1}
+  scale: {n_pairs: 2, grid: [[4, 0], [0, -4], [4, 4]], rand_grid: [[4, 0]], n_triples: 2, gap: [0.05, 5.0],
+          samples: 1, chain_doses: [0, 4, 8]}
